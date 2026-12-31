@@ -1,4 +1,3 @@
-2026-12-30T16:19:31Z 74fecb00ea6095c0f60a46d04f36cc7e3a64662b 白羽凛_OC项目总目录/03_对话记录/2026-12-31_T1-T8样例制作进度检查_对话归档_v01.md
 2026-12-30T16:22:57Z 0101ca86198105f2e1b07d5e8be6fb8b7814387a 白羽凛_OC项目总目录/02_关键词指令/07_第三阶段_角色视觉规范/第三阶段任务四_T1-T8单变量样例图制作_Muse执行关键词_v01.md
 2026-12-30T16:23:08Z ff64c74aa3f6eac1da24ccec635d0339aec68b78 白羽凛_OC项目总目录/04_项目资料与研究/样例图/T1-T8_待审核/media-generation-anime-girl-long-light-lavender-0-6d7b185d-b2dc-419d-a7d5-411062365eec.webp | 白羽凛_OC项目总目录/04_项目资料与研究/样例图/T1-T8_待审核/media-generation-anime-girl-long-light-lavender-0-73085b79-a44e-4074-a8cd-aed78c81c97e.webp | 白羽凛_OC项目总目录/04_项目资料与研究/样例图/T1-T8_待审核/media-generation-anime-girl-long-light-lavender-0-c9c75402-c1cf-4481-9dc7-a7e10c99581a.webp | 白羽凛_OC项目总目录/04_项目资料与研究/样例图/T1-T8_待审核/media-generation-anime-girl-with-long-low-satur-0-d4aae4c6-14d0-4681-ada1-4a71600a7e80.webp
 2026-12-30T16:25:04Z 4b552148fa680094de5443f15c2bf1ef86920145 白羽凛_OC项目总目录/02_关键词指令/07_第三阶段_角色视觉规范/第三阶段任务四_T1-T8单变量样例图制作_Muse执行关键词_v01.md
@@ -48,3 +47,4 @@
 2026-12-31T00:55:47Z b91fb18d3ba136a3a542038fb8a6b5848b615515 白羽凛_OC项目总目录/05_审核意见与修订任务/2026-12-31_T1-T8原图找回与上传通道验证报告_v01.md
 2026-12-31T01:00:20Z c2c4d00755b4d18e93dc4e44fab64b6c78591c8e 白羽凛（しらは りん）总文件.md
 2026-12-31T01:03:53Z fa3798c73a5dafbc30fba9dbed90b9e43d02b7af 白羽凛_OC项目总目录/08_AI交接包/完整资料索引与完整性说明.md
+2026-12-31T01:05:44Z 4fa5927d2fd08bc2772816c13e6988868a7e5c95 白羽凛_OC项目总目录/08_AI交接包/AI交接说明_角色规则与协作边界.md
